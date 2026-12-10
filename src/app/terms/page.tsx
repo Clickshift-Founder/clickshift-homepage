@@ -18,6 +18,10 @@ Templates marked "coming soon" are not yet for sale. Reserving one is not a purc
 
 Each case study states our role. Figures come from project records, our founder's work history, or the public sources linked on the page.
 
+## Social publishing tools
+
+Our social publishing assistant is an internal tool used for accounts that belong to our own team. It is not sold or offered to the public. Each post is approved by a person before it is published, and it follows the X and LinkedIn developer terms and policies. Access can be revoked by the account owner at any time (see our [Privacy page](/privacy)).
+
 ## Content
 
 The articles and designs on this site belong to ClickShift. You're welcome to quote short passages with a link back.
@@ -27,5 +31,5 @@ The articles and designs on this site belong to ClickShift. You're welcome to qu
 Questions: [${SITE.email}](mailto:${SITE.email}).`;
 
 export default function Terms() {
-  return <LegalPage title="Terms" updated="12 November 2026" md={md} />;
+  return <LegalPage title="Terms" updated="10 December 2026" md={md} />;
 }

@@ -20,6 +20,15 @@ const md = `ClickShift ("we") runs clickshift.io. This page explains what we col
 - We don't use your data to train AI models.
 - We keep analytics for as long as it is useful to understand trends, and briefs for as long as we are in conversation with you or have a working relationship.
 
+## Social publishing tools (X and LinkedIn)
+
+We build and run our own social publishing assistant. It drafts posts for accounts that belong to our own team and, after a person approves each post, publishes it through the official X API and LinkedIn API. It is not offered to the public.
+
+- **What it can access:** only the accounts that connected it, and only with the permissions shown on the X or LinkedIn consent screen (for example, publishing posts and reading the connected account's basic profile and its own posts' metrics).
+- **What it stores:** the access tokens the platform issues (kept encrypted on our own server, never in a browser), the drafts it writes, what was approved and published, and the public performance of those posts. It does not collect data about other people's accounts, followers or private messages.
+- **What it never does:** it doesn't post without a person's approval, sell or share data, use platform data for advertising, or train AI models on it.
+- **Disconnecting:** the account owner can revoke access at any time in X (Settings → Security and account access → Apps and sessions) or LinkedIn (Settings → Data privacy → Permitted services). We then delete the stored tokens; you can also ask us to delete the drafts and records.
+
 ## Client work
 
 When we build systems for clients, their data is handled under a separate written agreement with each client, including the privacy controls described in our case studies.
@@ -29,5 +38,5 @@ When we build systems for clients, their data is handled under a separate writte
 You can ask us to see, correct or delete any personal data we hold about you. Write to [${SITE.email}](mailto:${SITE.email}). Under Nigeria's Data Protection Act 2023, the UK GDPR and the EU GDPR, you can also complain to your data protection authority.`;
 
 export default function Privacy() {
-  return <LegalPage title="Privacy" updated="12 November 2026" md={md} />;
+  return <LegalPage title="Privacy" updated="10 December 2026" md={md} />;
 }

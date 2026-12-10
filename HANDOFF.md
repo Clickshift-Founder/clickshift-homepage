@@ -1,5 +1,14 @@
 # Handoff: ClickShift website
 
+## 2026-12-10
+
+- **/erp (ERP Solutions, "UNIT 03")**, asked for by the founder and a prospective marketing co-founder: the cost of not
+  having an ERP (six compounding costs), a calculator built only from the visitor's own numbers (yearly cost and "your
+  budget N× every year"), twelve industries, the modules, six delivery steps, quote after mapping. In the nav, the
+  sitemap and the brief builder (`service=erp`). `Slider` is now exported and takes an optional `format`.
+  No platform is claimed as past experience; prices aren't set yet (founder to decide, e.g. a paid mapping session).
+- **Privacy and Terms:** new sections on the social publishing tool (the X and LinkedIn apps point here).
+
 ## State on 2026-11-12
 
 **Branch `rebrand/factory-2045`.** Commit 124c81f (the rebrand) is pushed. Everything below is uncommitted on top of it.

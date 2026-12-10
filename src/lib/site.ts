@@ -38,6 +38,7 @@ export const BRAND = {
 export const NAV = [
   { href: "/work", label: "Work" },
   { href: "/automation", label: "Automation" },
+  { href: "/erp", label: "ERP" },
   { href: "/templates", label: "Templates" },
   { href: "/pricing", label: "Pricing" },
   { href: "/standard", label: "The 2045 Standard" },

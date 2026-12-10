@@ -9,6 +9,7 @@ import { SITE } from "@/lib/site";
 import { BUDGET_OPTIONS, TIMELINES } from "@/lib/enquiry";
 
 const EXTRA = [
+  { slug: "erp", name: "An ERP system" },
   { slug: "template", name: "A CRM template" },
   { slug: "other", name: "Something else" },
 ];

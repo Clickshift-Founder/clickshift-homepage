@@ -185,7 +185,7 @@ export function Marquee({ items, tone = "light" }: { items: Brand[]; tone?: "lig
 }
 
 /* ---------- Savings calculator ---------- */
-function Slider({
+export function Slider({
   label,
   value,
   set,
@@ -194,6 +194,7 @@ function Slider({
   step,
   suffix,
   hint,
+  format,
 }: {
   label: string;
   value: number;
@@ -203,14 +204,15 @@ function Slider({
   step: number;
   suffix: string;
   hint?: string;
+  /** Optional display, e.g. "$15,000"; replaces value + suffix. */
+  format?: (n: number) => string;
 }) {
 return (
   <label className="block">
     <span className="flex items-baseline justify-between gap-4">
       <span className="text-[15px] text-paper/80">{label}</span>
-      <span className="font-mono text-lg text-signal tabular-nums">
-        {value}
-        {suffix}
+      <span className="shrink-0 whitespace-nowrap font-mono text-lg text-signal tabular-nums">
+        {format ? format(value) : `${value}${suffix}`}
       </span>
     </span>
     <input
