@@ -60,6 +60,15 @@ const STEPS = [
   { n: "06", t: "Train and run", d: "Training per role, a runbook, and optional support while the system grows with you." },
 ];
 
+// Pricing (founder, 2026-12-11): ranges, plus "we tailor it". Software licences are quoted separately.
+const PACKAGES = [
+  { t: "Mapping session", w: "Process map, platform choice and a written quote. The fee comes off the build.", p: "$500 – $1,500", time: "1–2 weeks" },
+  { t: "Starter", w: "Finance, inventory and sales for up to about 20 users. Standard set-up, data moved over.", p: "$5,000 – $12,000", time: "4–6 weeks" },
+  { t: "Growth", w: "Several branches, purchasing, HR and payroll, integrations and custom reports.", p: "$15,000 – $40,000", time: "8–14 weeks" },
+  { t: "Enterprise", w: "Custom modules, several companies or countries.", p: "From $50,000", time: "Quoted" },
+  { t: "Support", w: "Monthly fixes, changes and training.", p: "$500 – $3,000 a month", time: "Ongoing" },
+];
+
 export default function ErpPage() {
   return (
     <>
@@ -165,17 +174,50 @@ export default function ErpPage() {
         </Container>
       </section>
 
-      {/* HOW WE DELIVER */}
-      <section className="bg-paper-2 py-16 sm:py-24">
+      {/* PRICING */}
+      <section id="pricing" className="scroll-mt-20 bg-paper-2 py-16 sm:py-24">
         <Container>
           <Reveal>
-            <Eyebrow n="05">How we deliver</Eyebrow>
+            <Eyebrow n="05">Pricing</Eyebrow>
+            <H2 className="mt-4 max-w-3xl">Clear ranges to plan with. A price that fits you.</H2>
+            <p className="mt-4 max-w-2xl text-mute">
+              Every business is different, so these are starting ranges, not a menu. We can tailor the scope, phasing and payment plan to your needs and agree terms that work for both sides.
+            </p>
+          </Reveal>
+          <ul className="mt-12 grid gap-px overflow-hidden rounded-[22px] border border-ink/10 bg-ink/10">
+            {PACKAGES.map((x, i) => (
+              <Reveal key={x.t} delay={i * 40}>
+                <li className="grid gap-2 bg-white p-6 sm:grid-cols-12 sm:items-baseline sm:gap-6">
+                  <h3 className="font-display text-xl tracking-tight sm:col-span-3">{x.t}</h3>
+                  <p className="text-[15px] leading-relaxed text-mute sm:col-span-5">{x.w}</p>
+                  <p className="font-mono text-[15px] text-ink sm:col-span-3 sm:text-right">{x.p}</p>
+                  <p className="font-mono text-[12px] uppercase tracking-wide text-cobalt sm:col-span-1 sm:text-right">{x.time}</p>
+                </li>
+              </Reveal>
+            ))}
+          </ul>
+          <p className="mt-6 max-w-2xl text-[14px] text-mute">
+            Prices are in US dollars. Software licences, where a platform needs them, are quoted separately.
+          </p>
+          <div className="mt-8">
+            <Button href="/contact?service=erp" variant="ink">
+              Talk about your budget <Arrow />
+            </Button>
+          </div>
+        </Container>
+      </section>
+
+      {/* HOW WE DELIVER */}
+      <section className="bg-paper py-16 sm:py-24">
+        <Container>
+          <Reveal>
+            <Eyebrow n="06">How we deliver</Eyebrow>
             <H2 className="mt-4 max-w-2xl">Six steps, and you own all of it.</H2>
           </Reveal>
           <ol className="mt-12 grid gap-px overflow-hidden rounded-[22px] border border-ink/10 bg-ink/10 sm:grid-cols-2 lg:grid-cols-3">
             {STEPS.map((s, i) => (
               <Reveal key={s.n} delay={i * 50}>
-                <li className="h-full bg-paper-2 p-6">
+                <li className="h-full bg-paper p-6">
                   <span className="font-mono text-[12px] text-cobalt">{s.n}</span>
                   <h3 className="mt-3 font-display text-2xl tracking-tight">{s.t}</h3>
                   <p className="mt-2 text-[15px] leading-relaxed text-mute">{s.d}</p>
