@@ -373,13 +373,13 @@ export const CASES: Case[] = [
   {
     slug: "zoom-to-drive",
     client: "EndGame",
-    title: "A Zoom archive and video player that cut a US$1,000 bill to under US$200",
+    title: "A Zoom archive and video player that saves about US$1,000 a year",
     line: "companies",
     role: "Designed, built and runs it",
     location: "Remote",
     summary:
       "An unattended pipeline moves every Zoom cloud recording to Google Drive, checks the copy, then frees the Zoom storage. A video player built for the team lets people watch every recording without opening Drive.",
-    metric: { value: "$1,000 → <$200", label: "a year on Zoom storage" },
+    metric: { value: "$1,000", label: "saved a year on Zoom storage" },
     challenge:
       "Classes and meetings were recorded to Zoom's cloud, and storage grew every month. Keeping it meant a larger Zoom plan. Moving recordings by hand took hours, people forgot, and a folder of video files in Drive is a poor place to watch a class.",
     built: [
@@ -390,7 +390,7 @@ export const CASES: Case[] = [
       "A cron schedule on Oracle Cloud's Always Free tier, so hosting costs nothing",
     ],
     outcome: [
-      "The Zoom bill went from about US$1,000 a year to under US$200, saving more than ₦1 million a year",
+      "Saves about US$1,000 (around ₦1.4 million) a year on Zoom storage",
       "No more manual downloads and uploads",
       "Recordings are easier to find and watch than they were in Zoom",
     ],
@@ -746,6 +746,36 @@ export const CASES: Case[] = [
     accent: "#2E44FF",
   },
   {
+    slug: "she2stardom",
+    client: "She2Stardom Cooperative",
+    title: "A members app for a women's cooperative: contributions, receipts and reminders in one place",
+    line: "institutions",
+    year: "2026",
+    role: "Designed and built it",
+    location: "Abuja, Nigeria",
+    summary:
+      "Members see what they have saved, pay each month and upload the receipt from their phone; admins confirm payments, follow up and report without a spreadsheet.",
+    challenge:
+      "A cooperative of women saving together, with business trainings, loans and health insurance on the way, was tracking contributions by hand. Members asked on WhatsApp what they had paid; admins matched bank alerts to names and chased receipts one chat at a time.",
+    built: [
+      "Sign-in with a phone number and date of birth the first time, then a personal PIN: nothing to remember on day one, no SMS costs",
+      "A member dashboard: total contributions, this month's status, monthly plan, next due date and progress towards loan eligibility",
+      "Monthly payment by bank transfer with the member's ID in the narration, and receipt upload from the phone's camera",
+      "An admin console: approve or reject receipts with a reason, record cash, add and edit members, plans and settings",
+      "One-tap WhatsApp reminders and results, announcements, a six-month collections chart and an Excel export",
+      "Installable on Android and iPhone like an app, with an offline page; built phone-first for members who do everything on mobile",
+    ],
+    outcome: [
+      "Every contribution recorded once, with a receipt number when it is confirmed",
+      "Members check their own records instead of asking an admin",
+      "Loans with referees chosen from the members are designed for the next phase",
+    ],
+    stack: ["Next.js", "TypeScript", "PostgreSQL", "Vercel", "PWA"],
+    pillars: ["trace", "care"],
+    services: ["systems-build"],
+    accent: "#9C1F6E",
+  },
+  {
     slug: "dc-connect",
     client: "Dominion City Dutse",
     title: "DC Connect: no first-time visitor forgotten",
@@ -808,6 +838,6 @@ export const PROOF = [
   { value: "50", label: "past reviewers' judgement built into one AI admissions reviewer", href: "/work/sppg-admissions-ai" },
   { value: "60%+", label: "less manual review, with a human at every decision", href: "/work/sppg-admissions-ai" },
   { value: "85%", label: "faster lead response", href: "/work/apex-armor" },
-  { value: "$1,000 → <$200", label: "a year on Zoom storage", href: "/work/zoom-to-drive" },
+  { value: "$1,000", label: "saved a year on Zoom storage", href: "/work/zoom-to-drive" },
   { value: "8", label: "AI agents running in production", href: "/work/quantumhire" },
 ];

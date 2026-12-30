@@ -189,7 +189,7 @@ export const TEMPLATES: Template[] = [
     platform: "n8n",
     useCase: "Operations",
     price: 39,
-    summary: "The workflow behind a Zoom bill cut from about $1,000 a year to under $200: archive, verify, then free Zoom storage.",
+    summary: "The workflow that saves about $1,000 a year on Zoom: archive, verify, then free Zoom storage.",
     includes: ["n8n workflow", "Integrity check before delete", "Duplicate-safe migration log", "Set-up guide"],
     preview: "flow",
     status: "soon",
