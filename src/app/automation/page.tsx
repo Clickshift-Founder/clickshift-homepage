@@ -41,7 +41,7 @@ export default function AutomationPage() {
             Your team was not hired to <span className="text-signal">copy and paste.</span>
           </>
         }
-        intro="We find the repeated, manual work that quietly costs you the most, automate it properly, and keep it running. The same craft that took a Zoom bill from $1,000 to under $200 and cut review time by 60%."
+        intro="We find the repeated, manual work that quietly costs you the most, automate it properly, and keep it running. The same craft that saves a team about $1,000 a year on Zoom and cut review time by 60%."
       >
         <div className="flex flex-col gap-3 sm:flex-row">
           <Button href="/contact?service=audit" variant="signal">

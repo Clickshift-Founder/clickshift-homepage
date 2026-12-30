@@ -373,13 +373,13 @@ export const CASES: Case[] = [
   {
     slug: "zoom-to-drive",
     client: "EndGame",
-    title: "A Zoom archive and video player that cut a US$1,000 bill to under US$200",
+    title: "A Zoom archive and video player that saves about US$1,000 a year",
     line: "companies",
     role: "Designed, built and runs it",
     location: "Remote",
     summary:
       "An unattended pipeline moves every Zoom cloud recording to Google Drive, checks the copy, then frees the Zoom storage. A video player built for the team lets people watch every recording without opening Drive.",
-    metric: { value: "$1,000 → <$200", label: "a year on Zoom storage" },
+    metric: { value: "$1,000", label: "saved a year on Zoom storage" },
     challenge:
       "Classes and meetings were recorded to Zoom's cloud, and storage grew every month. Keeping it meant a larger Zoom plan. Moving recordings by hand took hours, people forgot, and a folder of video files in Drive is a poor place to watch a class.",
     built: [
@@ -390,7 +390,7 @@ export const CASES: Case[] = [
       "A cron schedule on Oracle Cloud's Always Free tier, so hosting costs nothing",
     ],
     outcome: [
-      "The Zoom bill went from about US$1,000 a year to under US$200, saving more than ₦1 million a year",
+      "Saves about US$1,000 (around ₦1.4 million) a year on Zoom storage",
       "No more manual downloads and uploads",
       "Recordings are easier to find and watch than they were in Zoom",
     ],
@@ -838,6 +838,6 @@ export const PROOF = [
   { value: "50", label: "past reviewers' judgement built into one AI admissions reviewer", href: "/work/sppg-admissions-ai" },
   { value: "60%+", label: "less manual review, with a human at every decision", href: "/work/sppg-admissions-ai" },
   { value: "85%", label: "faster lead response", href: "/work/apex-armor" },
-  { value: "$1,000 → <$200", label: "a year on Zoom storage", href: "/work/zoom-to-drive" },
+  { value: "$1,000", label: "saved a year on Zoom storage", href: "/work/zoom-to-drive" },
   { value: "8", label: "AI agents running in production", href: "/work/quantumhire" },
 ];

@@ -33,7 +33,7 @@ export const PILLARS: { key: Pillar; n: string; name: string; line: string; test
     name: "Sustain",
     line: "Cheap to run, easy to hand over.",
     test: ["Will it survive the builder leaving?", "Does its cost grow slower than its use?", "Is it documented?"],
-    proof: { text: "An archive on free infrastructure took a Zoom bill from $1,000 a year to under $200.", href: "/work/zoom-to-drive" },
+    proof: { text: "An archive on free infrastructure saves about $1,000 a year on Zoom storage.", href: "/work/zoom-to-drive" },
   },
   {
     key: "care",

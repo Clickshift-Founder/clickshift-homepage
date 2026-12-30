@@ -64,7 +64,7 @@ Security is not a feature you add before launch. In [Kobocent](/work/kobocent), 
 Trust comes from proof. QuantumHire counts an application as submitted only when it sees the employer's confirmation, and keeps a screenshot. Our programme systems for the [World Bank, UN Women and FCDO-funded programmes](/work/chevening-fcdo-sweeap) were built so that every number in a donor report can be traced back to a person and a date.
 
 ### 4. Sustain
-The products that last are the ones that are cheap to keep alive. We run production systems on free and low-cost infrastructure. One [automation](/work/zoom-to-drive) costs nothing to host, and it cut a Zoom bill from about $1,000 a year to under $200.
+The products that last are the ones that are cheap to keep alive. We run production systems on free and low-cost infrastructure. One [automation](/work/zoom-to-drive) costs nothing to host, and it saves about $1,000 a year on Zoom.
 
 ### 5. Care
 Empathy is a design input. In the women's programmes, privacy controls for sensitive data were built in from the start. In QuantumHire, the agents never invent a degree or an employer. They only reorder and reword what is true.
@@ -79,7 +79,7 @@ That is why ClickShift exists: a factory for solutions that are still worth usin
   },
   {
     slug: "how-we-cut-a-1000-zoom-bill-to-under-200",
-    title: "How we cut a $1,000 Zoom bill to under $200 with one unattended script",
+    title: "How we saved $1,000 a year on Zoom with one unattended script",
     description:
       "Cloud recordings were quietly forcing a bigger Zoom plan. A small archive pipeline on free infrastructure fixed it for good. Here is the design, step by step.",
     category: "Automation",
@@ -87,7 +87,7 @@ That is why ClickShift exists: a factory for solutions that are still worth usin
     readMinutes: 5,
     cases: ["zoom-to-drive"],
     services: ["single-workflow", "audit"],
-    body: `The most valuable automations are often the dullest. This one moves files. It also saves more than ₦1 million a year.
+    body: `The most valuable automations are often the dullest. This one moves files. It also saves about $1,000 (around ₦1.4 million) a year.
 
 ## The problem nobody owned
 
@@ -109,7 +109,7 @@ It runs on a cron schedule on Oracle Cloud's Always Free tier. **Hosting costs n
 
 ## The result
 
-The Zoom bill dropped from about $1,000 a year to **under $200**. The manual download-and-upload job disappeared. Recordings became easier to find. It has run unattended ever since.
+It saves about **$1,000 a year** (around ₦1.4 million) on Zoom storage. The manual download-and-upload job disappeared. Recordings became easier to find. It has run unattended ever since.
 
 ## What to take from it
 
