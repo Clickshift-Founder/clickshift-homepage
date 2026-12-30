@@ -746,6 +746,36 @@ export const CASES: Case[] = [
     accent: "#2E44FF",
   },
   {
+    slug: "she2stardom",
+    client: "She2Stardom Cooperative",
+    title: "A members app for a women's cooperative: contributions, receipts and reminders in one place",
+    line: "institutions",
+    year: "2026",
+    role: "Designed and built it",
+    location: "Abuja, Nigeria",
+    summary:
+      "Members see what they have saved, pay each month and upload the receipt from their phone; admins confirm payments, follow up and report without a spreadsheet.",
+    challenge:
+      "A cooperative of women saving together, with business trainings, loans and health insurance on the way, was tracking contributions by hand. Members asked on WhatsApp what they had paid; admins matched bank alerts to names and chased receipts one chat at a time.",
+    built: [
+      "Sign-in with a phone number and date of birth the first time, then a personal PIN: nothing to remember on day one, no SMS costs",
+      "A member dashboard: total contributions, this month's status, monthly plan, next due date and progress towards loan eligibility",
+      "Monthly payment by bank transfer with the member's ID in the narration, and receipt upload from the phone's camera",
+      "An admin console: approve or reject receipts with a reason, record cash, add and edit members, plans and settings",
+      "One-tap WhatsApp reminders and results, announcements, a six-month collections chart and an Excel export",
+      "Installable on Android and iPhone like an app, with an offline page; built phone-first for members who do everything on mobile",
+    ],
+    outcome: [
+      "Every contribution recorded once, with a receipt number when it is confirmed",
+      "Members check their own records instead of asking an admin",
+      "Loans with referees chosen from the members are designed for the next phase",
+    ],
+    stack: ["Next.js", "TypeScript", "PostgreSQL", "Vercel", "PWA"],
+    pillars: ["trace", "care"],
+    services: ["systems-build"],
+    accent: "#9C1F6E",
+  },
+  {
     slug: "dc-connect",
     client: "Dominion City Dutse",
     title: "DC Connect: no first-time visitor forgotten",
